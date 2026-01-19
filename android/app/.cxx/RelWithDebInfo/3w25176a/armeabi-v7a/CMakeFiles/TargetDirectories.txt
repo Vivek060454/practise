@@ -1,0 +1,2 @@
+C:/Users/user/StudioProjects/practise/android/app/.cxx/RelWithDebInfo/3w25176a/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/user/StudioProjects/practise/android/app/.cxx/RelWithDebInfo/3w25176a/armeabi-v7a/CMakeFiles/rebuild_cache.dir
